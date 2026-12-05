@@ -12,6 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" href="case-of-the-day.css">
 </head>
 
 <body>
@@ -236,23 +237,7 @@
         <div class="section-title" style="margin-bottom:12px">
           <div><h2>Case of the Day <small style="font-size:8px;color:#6b8393;font-weight:600">IMAGE-BASED LEARNING</small></h2></div>
         </div>
-        <div class="case-box">
-          <div class="case-image">
-            <img src="https://images.unsplash.com/photo-1530497610245-94d3c16c777d?auto=format&fit=crop&w=650&q=85" alt="Brain imaging case">
-          </div>
-          <div class="case-content">
-            <div class="case-meta"><span class="pill">Case #0247</span><span class="pill">MRI</span><span class="pill">Brain</span><span class="pill">Intermediate</span></div>
-            <p class="case-question">What is the most likely finding?</p>
-            <ul class="options">
-              <li><b>A.</b> Glioblastoma</li>
-              <li><b>B.</b> PCNSL</li>
-              <li><b>C.</b> Metastasis</li>
-              <li><b>D.</b> Abscess</li>
-            </ul>
-            <button class="btn btn-primary reveal" onclick="revealAnswer()">Reveal Answer →</button>
-            <div class="answer" id="answer">Answer: A — Glioblastoma (educational example).</div>
-          </div>
-        </div>
+        <div id="case-of-the-day"></div>
       </div>
 
       <div class="why">
@@ -469,5 +454,7 @@
 <div class="toast" id="toast"></div>
 
 <script src="js/index.js"></script>
+<script src="cases-data.js"></script>
+<script src="case-of-the-day.js"></script>
 </body>
 </html>
