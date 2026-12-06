@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const $ = id => document.getElementById(id);
-  const KEY = 'radiodx.mock.v2', SK = 'radiodx.mock.sess.', NEG = 0.25, SEC_PER_Q = 36, MAX_Q = 50;  // MAX_Q = questions per test (random). Change 50 to 100 etc. if you want
+  const KEY = 'radiodx.mock.v2', SK = 'radiodx.mock.sess.', NEG = 0.25, SEC_PER_Q = 36;
   let Q = [], EX = [], P = [], cur = null, S = null, LAST = null, timer = null;
 
   const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -12,8 +12,7 @@
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const hms = s => [s / 3600, s / 60 % 60, s % 60].map(x => String(Math.floor(x)).padStart(2, '0')).join(':');
   const pQs = p => Q.filter(q => p.topics.includes(q.topic));
-  const cnt = p => Math.min(pQs(p).length, MAX_Q);
-  const mins = p => Math.ceil(cnt(p) * SEC_PER_Q / 60);
+  const mins = p => Math.ceil(pQs(p).length * SEC_PER_Q / 60);
   const pct = r => r.total ? Math.round(100 * r.marks / r.total) : 0;
   const lastOf = p => load().filter(r => r.paper === p.id).slice(-1)[0];
 
@@ -31,7 +30,7 @@
     $('nav').innerHTML = `<div class="nh">RadioDx | Physics Practice</div>
       <button class="ni ${!cur ? 'on' : ''}" data-p="">How to use mock exams</button>` +
       EX.map(e => `<div class="eh">${esc(e.title)}</div>` + e.papers.map(p =>
-        `<button class="ni ${cur && cur.id === p.id ? 'on' : ''}" data-p="${p.id}"><span class="dot ${R.some(r => r.paper === p.id) ? 'done' : ''}"></span>${esc(p.title)}<small>(${cnt(p)} questions / ${mins(p)} minutes)</small></button>`).join('')).join('');
+        `<button class="ni ${cur && cur.id === p.id ? 'on' : ''}" data-p="${p.id}"><span class="dot ${R.some(r => r.paper === p.id) ? 'done' : ''}"></span>${esc(p.title)}<small>(${pQs(p).length} questions / ${mins(p)} minutes)</small></button>`).join('')).join('');
     $('nav').querySelectorAll('[data-p]').forEach(b => b.onclick = () => { $('nav').classList.remove('open'); b.dataset.p ? openPaper(P.find(p => p.id === b.dataset.p)) : home(); });
   }
   function side(r) {
@@ -60,17 +59,17 @@
   /* ---------- paper start screen ---------- */
   function openPaper(p) {
     stop(); cur = p; S = null; nav();
-    const r = lastOf(p), sv = jget(SK + p.id), n = cnt(p), bank = pQs(p).length;
+    const r = lastOf(p), sv = jget(SK + p.id), n = pQs(p).length;
     side(r);
     $('main').innerHTML = `<h1>${esc(p.title)} (${n} questions / ${mins(p)} minutes)</h1>${crumb('Radiology Physics Mock Exam 1', p.title)}
-      <div class="card"><p>Questions: <b>${n}</b>${bank > n ? ` (random from ${bank} in the bank)` : ''} &nbsp; Time limit: <b>${hms(n * SEC_PER_Q)}</b>${r ? ` &nbsp; Last score: <b>${pct(r)}%</b>` : ''}</p>
+      <div class="card"><p>Questions: <b>${n}</b> &nbsp; Time limit: <b>${hms(n * SEC_PER_Q)}</b>${r ? ` &nbsp; Last score: <b>${pct(r)}%</b>` : ''}</p>
       <label><input type="checkbox" id="neg" ${sv && sv.neg ? 'checked disabled' : ''}> Negative marking (-${NEG} per wrong answer)</label>
       <div class="row">${sv ? '<button class="btn" id="res">Resume Quiz</button><button class="btn out" id="go">Start fresh</button>' : '<button class="btn" id="go">Start Quiz</button>'}</div></div>`;
     $('go').onclick = () => begin(p, $('neg').checked);
     if (sv) $('res').onclick = () => { S = sv; timerOn(); quiz(); };
   }
   function begin(p, neg) {
-    const qs = shuffle(pQs(p)).slice(0, MAX_Q).map(q => {   // shuffle MCQ options (not True/False) and remap the right answer
+    const qs = shuffle(pQs(p)).map(q => {   // shuffle MCQ options (not True/False) and remap the right answer
       if (q.options.length === 2) return q;
       const o = shuffle(q.options.map((_, i) => i));
       return Object.assign({}, q, { options: o.map(i => q.options[i]), answer: o.indexOf(q.answer) });

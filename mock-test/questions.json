@@ -4485,5 +4485,410 @@
   ],
   "answer": 1,
   "explain": "At the level of the pulmonary trunk, the round vessel in the centre-right of the mediastinum is the ascending aorta."
+ },
+ {
+  "id": 350,
+  "topic": "Radiography",
+  "subtopic": "Wrist & Forearm Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-01.jpg",
+  "options": [
+   "Head of ulna",
+   "Radial styloid process",
+   "Head of radius",
+   "Pisiform"
+  ],
+  "answer": 0,
+  "explain": "On this lateral wrist radiograph the arrow marks the rounded distal end of the ulna, the head of the ulna, which articulates with the ulnar notch of the radius at the distal radioulnar joint."
+ },
+ {
+  "id": 351,
+  "topic": "Radiography",
+  "subtopic": "Hysterosalpingography",
+  "q": "Name the anatomical variant shown on this hysterosalpingogram (HSG).",
+  "image": "images/xray-anat-02.jpg",
+  "options": [
+   "Bicornuate / septate uterus",
+   "Normal uterus",
+   "Unicornuate uterus",
+   "T-shaped uterus"
+  ],
+  "answer": 0,
+  "explain": "Contrast fills two separate, divergent uterine cavities (a V or Y shape) instead of one triangular cavity. This is a bicornuate or septate uterus. HSG shows the cavity only; the outer fundal contour (MRI or ultrasound) is needed to tell bicornuate from septate."
+ },
+ {
+  "id": 352,
+  "topic": "Radiography",
+  "subtopic": "Elbow Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-03.jpg",
+  "options": [
+   "Trochlea (right humerus)",
+   "Capitellum",
+   "Radial head",
+   "Olecranon fossa"
+  ],
+  "answer": 0,
+  "explain": "On this AP elbow radiograph the arrows lie at the medial articular surface where the humerus meets the ulna. This pulley-shaped surface is the trochlea, which articulates with the trochlear notch of the ulna. The capitellum is lateral and articulates with the radial head."
+ },
+ {
+  "id": 353,
+  "topic": "Radiography",
+  "subtopic": "Chest Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-04.jpg",
+  "options": [
+   "Inferior vena cava",
+   "Oesophagus",
+   "Descending aorta",
+   "Right hemidiaphragm"
+  ],
+  "answer": 0,
+  "explain": "On the lateral chest radiograph the arrows show the soft-tissue band just above the posterior diaphragm, which is the inferior vena cava entering the right atrium. It is seen in the retrocardiac, posterior-inferior part of the chest."
+ },
+ {
+  "id": 354,
+  "topic": "Radiography",
+  "subtopic": "Shoulder Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-05.jpg",
+  "options": [
+   "Left coracoid process",
+   "Left acromion",
+   "Left clavicle",
+   "Left humeral head"
+  ],
+  "answer": 0,
+  "explain": "The arrow marks the beak-like projection arising from the upper scapular neck, the coracoid process. It projects anteriorly and laterally, below the clavicle, and gives attachment to the pectoralis minor, short head of biceps and coracobrachialis."
+ },
+ {
+  "id": 355,
+  "topic": "Radiography",
+  "subtopic": "Urinary Tract (IVU)",
+  "q": "Name the anatomical variant shown on this IVU (5-minute film).",
+  "image": "images/xray-anat-06.jpg",
+  "options": [
+   "Right duplex (duplicated) kidney",
+   "Horseshoe kidney",
+   "Right pelvic kidney",
+   "Right hydronephrosis"
+  ],
+  "answer": 0,
+  "explain": "The right kidney has two separate pelvicalyceal systems (upper and lower moieties) drained by two ureters, or a bifid pelvis. This is a duplex kidney, the commonest renal anomaly. A normal kidney has a single collecting system."
+ },
+ {
+  "id": 356,
+  "topic": "Radiography",
+  "subtopic": "Wrist & Hand Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-07.jpg",
+  "options": [
+   "Right scaphoid",
+   "Right lunate",
+   "Right triquetrum",
+   "Right capitate"
+  ],
+  "answer": 0,
+  "explain": "On this PA wrist the arrow marks the scaphoid, the largest bone in the proximal carpal row on the radial side, lying just distal to the radius. It is the most commonly fractured carpal bone."
+ },
+ {
+  "id": 357,
+  "topic": "Radiography",
+  "subtopic": "GI Tract (Barium Study)",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-08.jpg",
+  "options": [
+   "Third part of duodenum (D3)",
+   "First part of duodenum (D1)",
+   "Second part of duodenum (D2)",
+   "Duodenojejunal flexure"
+  ],
+  "answer": 0,
+  "explain": "The horizontal limb of the duodenum, D3, crosses from right to left in front of the aorta and IVC, below the pancreatic head. On this barium study it is the horizontal segment with feathery mucosal folds."
+ },
+ {
+  "id": 358,
+  "topic": "Radiography",
+  "subtopic": "Ankle & Foot Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-09.jpg",
+  "options": [
+   "Head of right talus",
+   "Calcaneus",
+   "Navicular",
+   "Cuboid"
+  ],
+  "answer": 0,
+  "explain": "On this lateral foot the arrow marks the anterior rounded part of the talus, the head, which articulates with the navicular. The talus sits above the calcaneus, and the head points toward the forefoot."
+ },
+ {
+  "id": 359,
+  "topic": "Radiography",
+  "subtopic": "Skull Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-10.jpg",
+  "options": [
+   "Pinna",
+   "External acoustic meatus",
+   "Mastoid air cells",
+   "Zygomatic arch"
+  ],
+  "answer": 0,
+  "explain": "The arrow points to the soft-tissue outline of the external ear on this lateral skull radiograph. This is the pinna (auricle), which is made of elastic cartilage and skin."
+ },
+ {
+  "id": 360,
+  "topic": "Radiography",
+  "subtopic": "Elbow Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/xray-anat-11.jpg",
+  "options": [
+   "Right lateral epicondyle of the humerus",
+   "Right medial epicondyle of the humerus",
+   "Radial head",
+   "Coronoid process"
+  ],
+  "answer": 0,
+  "explain": "The arrow marks the bony projection on the lateral side of the distal humerus, the lateral epicondyle. It gives origin to the common extensor tendon. The medial epicondyle is the larger prominence on the opposite side."
+ },
+ {
+  "id": 361,
+  "topic": "CT",
+  "subtopic": "Spine Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-01.jpg",
+  "options": [
+   "T1 spinous process",
+   "C7 spinous process",
+   "C6 spinous process",
+   "T2 spinous process"
+  ],
+  "answer": 0,
+  "explain": "On this sagittal bone-window CT of the cervical spine the arrow marks the spinous process of T1. The lowest of the long cervical spinous processes is C7 (vertebra prominens), and the next one below it is T1."
+ },
+ {
+  "id": 362,
+  "topic": "CT",
+  "subtopic": "Head & Neck Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-02.jpg",
+  "options": [
+   "Sphenoid sinus",
+   "Ethmoid air cells",
+   "Maxillary sinus",
+   "Mastoid air cells"
+  ],
+  "answer": 0,
+  "explain": "On this axial bone-window CT the arrow is within the large air-filled cavity in the body of the sphenoid bone, behind the nasal cavity and ethmoid cells. This is the sphenoid sinus."
+ },
+ {
+  "id": 363,
+  "topic": "CT",
+  "subtopic": "Foot Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-03.jpg",
+  "options": [
+   "Cuboid bone",
+   "Navicular",
+   "Calcaneus",
+   "Medial cuneiform"
+  ],
+  "answer": 0,
+  "explain": "On this axial CT of the foot the arrow marks the cuboid, on the lateral side of the midfoot. It lies in front of the calcaneus and articulates with the 4th and 5th metatarsal bases."
+ },
+ {
+  "id": 364,
+  "topic": "CT",
+  "subtopic": "Neck & Chest Vessels",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-04.jpg",
+  "options": [
+   "Left common carotid artery",
+   "Left subclavian artery",
+   "Brachiocephalic trunk",
+   "Left internal jugular vein"
+  ],
+  "answer": 0,
+  "explain": "On this coronal contrast CT the arrow marks the vessel running up the left side of the neck beside the trachea. This is the left common carotid artery, which arises directly from the aortic arch."
+ },
+ {
+  "id": 365,
+  "topic": "CT",
+  "subtopic": "Abdominal Vessels",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-05.jpg",
+  "options": [
+   "Left gastric artery",
+   "Splenic artery",
+   "Common hepatic artery",
+   "Superior mesenteric artery"
+  ],
+  "answer": 0,
+  "explain": "The arrow marks a small branch of the coeliac trunk running up toward the gastro-oesophageal junction along the lesser curvature of the stomach. This is the left gastric artery, the smallest of the three coeliac branches."
+ },
+ {
+  "id": 366,
+  "topic": "CT",
+  "subtopic": "Abdominal Vessels",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-06.jpg",
+  "options": [
+   "Left renal vein",
+   "Left renal artery",
+   "Inferior vena cava",
+   "Splenic vein"
+  ],
+  "answer": 0,
+  "explain": "On this axial contrast CT the arrow marks the vein running from the left renal hilum, passing between the SMA (in front) and the aorta (behind), and draining into the IVC. This is the left renal vein."
+ },
+ {
+  "id": 367,
+  "topic": "CT",
+  "subtopic": "Brain Vessels",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-07.jpg",
+  "options": [
+   "Basilar artery",
+   "Right vertebral artery",
+   "Internal carotid artery",
+   "Middle cerebral artery"
+  ],
+  "answer": 0,
+  "explain": "The arrow marks a small, bright round dot in the CSF-filled prepontine cistern, directly in front of the pons. This is the basilar artery, formed by the union of the two vertebral arteries."
+ },
+ {
+  "id": 368,
+  "topic": "CT",
+  "subtopic": "Chest Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-08.jpg",
+  "options": [
+   "Oesophagus",
+   "Descending aorta",
+   "Inferior vena cava",
+   "Azygos vein"
+  ],
+  "answer": 0,
+  "explain": "At the level of the oesophageal hiatus the arrow marks a small air-containing tube just in front of the aorta and left of midline, entering the diaphragm. This is the oesophagus."
+ },
+ {
+  "id": 369,
+  "topic": "CT",
+  "subtopic": "Abdominal Wall & Muscles",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-09.jpg",
+  "options": [
+   "Left quadratus lumborum",
+   "Left psoas major",
+   "Left erector spinae",
+   "Left iliacus"
+  ],
+  "answer": 0,
+  "explain": "The arrow marks the flat muscle on the posterior abdominal wall, lateral to the vertebral body and psoas, just in front of the erector spinae. This is the quadratus lumborum, which extends the 12th rib and laterally flexes the trunk."
+ },
+ {
+  "id": 370,
+  "topic": "CT",
+  "subtopic": "Chest Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-10.jpg",
+  "options": [
+   "Bronchus intermedius",
+   "Right main bronchus",
+   "Left main bronchus",
+   "Right upper lobe bronchus"
+  ],
+  "answer": 0,
+  "explain": "On this coronal lung-window CT the arrow marks the segment of the right bronchial tree between the origin of the right upper lobe bronchus and the origins of the middle and lower lobe bronchi. This is the bronchus intermedius."
+ },
+ {
+  "id": 371,
+  "topic": "CT",
+  "subtopic": "Lower Limb Vessels",
+  "q": "Which vessel is the arrow pointing to?",
+  "image": "images/ct-anat-11.jpg",
+  "options": [
+   "Popliteal artery",
+   "Femoral artery",
+   "Anterior tibial artery",
+   "Posterior tibial artery"
+  ],
+  "answer": 0,
+  "explain": "On this sagittal CT angiogram of the leg the arrow marks the artery behind the knee joint. This is the popliteal artery, the continuation of the femoral artery after the adductor hiatus, which divides into the anterior and posterior tibial arteries."
+ },
+ {
+  "id": 372,
+  "topic": "MRI",
+  "subtopic": "Brain Venous Anatomy (MRV)",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-01.jpg",
+  "options": [
+   "Transverse sinus",
+   "Superior sagittal sinus",
+   "Sigmoid sinus",
+   "Straight sinus"
+  ],
+  "answer": 0,
+  "explain": "On this MR venogram the arrow marks the venous sinus running horizontally along the posterior skull base, from the confluence of sinuses laterally. This is the transverse sinus, which continues as the sigmoid sinus."
+ },
+ {
+  "id": 373,
+  "topic": "MRI",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-02.jpg",
+  "options": [
+   "Right head of caudate nucleus",
+   "Right putamen",
+   "Right thalamus",
+   "Right globus pallidus"
+  ],
+  "answer": 0,
+  "explain": "On this axial T2 image the arrow marks the grey-matter mass bulging into the lateral wall of the frontal horn of the lateral ventricle. This is the head of the caudate nucleus (the image is labelled R, so it is the right side)."
+ },
+ {
+  "id": 374,
+  "topic": "MRI",
+  "subtopic": "Orbit Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-03.jpg",
+  "options": [
+   "Right medial rectus muscle",
+   "Right lateral rectus muscle",
+   "Right optic nerve",
+   "Right superior oblique muscle"
+  ],
+  "answer": 0,
+  "explain": "On this axial T2 image of the orbits the arrow marks the extra-ocular muscle running along the medial wall of the orbit. This is the medial rectus, which adducts the eye (it is supplied by the oculomotor nerve)."
+ },
+ {
+  "id": 375,
+  "topic": "MRI",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-04.jpg",
+  "options": [
+   "Corpus callosum (body)",
+   "Fornix",
+   "Septum pellucidum",
+   "Anterior commissure"
+  ],
+  "answer": 0,
+  "explain": "On this coronal T1 image the arrow marks the thick band of white matter forming the roof of the lateral ventricles at the midline. This is the body of the corpus callosum, the main commissure connecting the two cerebral hemispheres."
+ },
+ {
+  "id": 376,
+  "topic": "MRI",
+  "subtopic": "MRCP",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-05.jpg",
+  "options": [
+   "Pancreatic duct",
+   "Common bile duct",
+   "Cystic duct",
+   "Duodenum"
+  ],
+  "answer": 0,
+  "explain": "On this MRCP (heavily T2-weighted fluid image) the arrow marks the thin tubular structure running across the pancreas toward the duodenum. This is the pancreatic duct, which joins the bile duct at the ampulla of Vater."
  }
 ]
