@@ -4890,5 +4890,350 @@
   ],
   "answer": 0,
   "explain": "On this MRCP (heavily T2-weighted fluid image) the arrow marks the thin tubular structure running across the pancreas toward the duodenum. This is the pancreatic duct, which joins the bile duct at the ampulla of Vater."
+ },
+ {
+  "id": 377,
+  "topic": "CT",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-12.jpg",
+  "options": [
+   "Head of caudate nucleus",
+   "Putamen",
+   "Thalamus",
+   "Hippocampus"
+  ],
+  "answer": 0,
+  "explain": "On this sagittal non-contrast CT the arrow marks the rounded grey-matter mass at the front of the lateral ventricle. This is the head of the caudate nucleus, which forms the lateral wall of the frontal horn."
+ },
+ {
+  "id": 378,
+  "topic": "CT",
+  "subtopic": "Skull Base Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-13.jpg",
+  "options": [
+   "Left carotid canal",
+   "Left jugular foramen",
+   "Left foramen lacerum",
+   "Left foramen ovale"
+  ],
+  "answer": 0,
+  "explain": "On this axial bone-window CT the arrow marks the bony canal in the petrous temporal bone through which the internal carotid artery enters the skull. This is the (left) carotid canal, which lies in front of the jugular foramen."
+ },
+ {
+  "id": 379,
+  "topic": "CT",
+  "subtopic": "Brain Vessels",
+  "q": "Which vessel is the arrow pointing to?",
+  "image": "images/ct-anat-14.jpg",
+  "options": [
+   "Left posterior cerebral artery",
+   "Left middle cerebral artery",
+   "Left anterior cerebral artery",
+   "Left superior cerebellar artery"
+  ],
+  "answer": 0,
+  "explain": "On this axial CT angiogram the arrow marks the vessel curving around the midbrain from the top of the basilar artery. This is the left posterior cerebral artery (PCA), which supplies the occipital lobe."
+ },
+ {
+  "id": 380,
+  "topic": "CT",
+  "subtopic": "Brain Vessels",
+  "q": "Which vessel is the arrow pointing to?",
+  "image": "images/ct-anat-15.jpg",
+  "options": [
+   "Left anterior inferior cerebellar artery (AICA)",
+   "Left posterior inferior cerebellar artery (PICA)",
+   "Left superior cerebellar artery",
+   "Basilar artery"
+  ],
+  "answer": 0,
+  "explain": "On this axial CT angiogram the arrow marks a small vessel near the pons at the cerebellopontine angle. This is the left AICA, which arises from the lower basilar artery and often loops toward the internal acoustic meatus."
+ },
+ {
+  "id": 381,
+  "topic": "CT",
+  "subtopic": "Brain Vessels",
+  "q": "Which vessel is the arrow pointing to?",
+  "image": "images/ct-anat-16.jpg",
+  "options": [
+   "Right internal carotid artery (petrous portion)",
+   "Right internal carotid artery (cavernous portion)",
+   "Right vertebral artery",
+   "Right middle cerebral artery"
+  ],
+  "answer": 0,
+  "explain": "The arrow marks the internal carotid artery as it runs inside the carotid canal of the petrous temporal bone. This is the petrous (C2) segment of the right ICA, which lies lateral to the sphenoid sinus and behind the cavernous segment."
+ },
+ {
+  "id": 382,
+  "topic": "CT",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-17.jpg",
+  "options": [
+   "Falx cerebri",
+   "Tentorium cerebelli",
+   "Superior sagittal sinus",
+   "Septum pellucidum"
+  ],
+  "answer": 0,
+  "explain": "On this axial non-contrast CT the arrow marks the thin, slightly bright midline line between the two cerebral hemispheres. This is the falx cerebri, a fold of dura mater that carries the superior sagittal sinus along its upper edge."
+ },
+ {
+  "id": 383,
+  "topic": "CT",
+  "subtopic": "Posterior Fossa Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-18.jpg",
+  "options": [
+   "Right cerebellar tonsil",
+   "Right cerebellar hemisphere",
+   "Medulla oblongata",
+   "Fourth ventricle"
+  ],
+  "answer": 0,
+  "explain": "At the level of the foramen magnum the arrow marks the rounded lower part of the cerebellar hemisphere beside the medulla. This is the cerebellar tonsil, which normally lies above the foramen magnum (tonsillar herniation is when it descends below it)."
+ },
+ {
+  "id": 384,
+  "topic": "CT",
+  "subtopic": "Brain Venous Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-19.jpg",
+  "options": [
+   "Straight sinus",
+   "Superior sagittal sinus",
+   "Transverse sinus",
+   "Inferior sagittal sinus"
+  ],
+  "answer": 0,
+  "explain": "On this 3D CT venogram the arrow marks the venous channel running backward and downward from the great vein of Galen to the confluence of sinuses. This is the straight sinus, formed by the inferior sagittal sinus and the great cerebral vein."
+ },
+ {
+  "id": 385,
+  "topic": "CT",
+  "subtopic": "Ventricular System",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-20.jpg",
+  "options": [
+   "Choroid plexus",
+   "Septum pellucidum",
+   "Fornix",
+   "Caudate nucleus"
+  ],
+  "answer": 0,
+  "explain": "The arrow marks the tissue within the body and atrium of the lateral ventricle. This is the choroid plexus, which produces CSF and often calcifies in older people, so it can look bright on CT."
+ },
+ {
+  "id": 386,
+  "topic": "CT",
+  "subtopic": "Ventricular System",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-21.jpg",
+  "options": [
+   "Right temporal horn of the lateral ventricle",
+   "Right sylvian fissure",
+   "Suprasellar cistern",
+   "Fourth ventricle"
+  ],
+  "answer": 0,
+  "explain": "On this axial CT at the level of the midbrain the arrow marks a thin CSF space in the medial part of the temporal lobe. This is the temporal (inferior) horn of the right lateral ventricle, which lies in front of the hippocampus."
+ },
+ {
+  "id": 387,
+  "topic": "CT",
+  "subtopic": "Skull Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-22.jpg",
+  "options": [
+   "Intraosseous arachnoid granulations",
+   "Emissary vein canal",
+   "Lambdoid suture",
+   "Occipital bone fracture"
+  ],
+  "answer": 0,
+  "explain": "On this bone-window CT the arrow marks small, well-defined, rounded lucent areas in the inner table of the occipital bone next to the venous sinus. These are intraosseous arachnoid granulations, which are normal variants that drain CSF into the venous sinus and should not be mistaken for a lytic lesion."
+ },
+ {
+  "id": 388,
+  "topic": "CT",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/ct-anat-23.jpg",
+  "options": [
+   "Right cerebral peduncle",
+   "Right substantia nigra",
+   "Right red nucleus",
+   "Right thalamus"
+  ],
+  "answer": 0,
+  "explain": "On this axial CT at the level of the midbrain the arrow marks the thick bundle of fibres on the right side of the front of the midbrain, beside the interpeduncular cistern. This is the right cerebral peduncle."
+ },
+ {
+  "id": 389,
+  "topic": "MRI",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-06.jpg",
+  "options": [
+   "Insular cortex",
+   "Cingulate gyrus",
+   "Hippocampus",
+   "Precentral gyrus"
+  ],
+  "answer": 0,
+  "explain": "On this parasagittal T1 image the arrow marks the cortex folded deep within the lateral (sylvian) fissure. This is the insular cortex (insula), which is covered by the frontal, parietal and temporal opercula."
+ },
+ {
+  "id": 390,
+  "topic": "MRI",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-07.jpg",
+  "options": [
+   "Right substantia nigra",
+   "Right red nucleus",
+   "Right cerebral peduncle",
+   "Right globus pallidus"
+  ],
+  "answer": 0,
+  "explain": "On this axial T2 image of the midbrain the arrow marks the structure just behind the cerebral peduncle. This is the substantia nigra, which makes dopamine and is involved in Parkinson disease."
+ },
+ {
+  "id": 391,
+  "topic": "MRI",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-08.jpg",
+  "options": [
+   "Left central sulcus",
+   "Left precentral sulcus",
+   "Left postcentral sulcus",
+   "Left sylvian fissure"
+  ],
+  "answer": 0,
+  "explain": "On this axial FLAIR image the arrow marks the long sulcus on the lateral surface of the hemisphere that separates the frontal and parietal lobes. This is the central sulcus (Rolandic fissure), with the motor cortex in front of it and the sensory cortex behind it."
+ },
+ {
+  "id": 392,
+  "topic": "MRI",
+  "subtopic": "Ventricular System",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-09.jpg",
+  "options": [
+   "Cerebral aqueduct",
+   "Third ventricle",
+   "Fourth ventricle",
+   "Quadrigeminal cistern"
+  ],
+  "answer": 0,
+  "explain": "On this axial T2 image the arrow marks the narrow, bright CSF channel in the midbrain. This is the cerebral aqueduct (of Sylvius), which connects the third and fourth ventricles."
+ },
+ {
+  "id": 393,
+  "topic": "MRI",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-10.jpg",
+  "options": [
+   "Quadrigeminal bodies (colliculi)",
+   "Thalami",
+   "Mamillary bodies",
+   "Hippocampi"
+  ],
+  "answer": 0,
+  "explain": "On this coronal T1 image the arrows mark the paired rounded elevations on the back of the midbrain. These are the quadrigeminal bodies (superior and inferior colliculi) of the tectum, concerned with visual and auditory reflexes."
+ },
+ {
+  "id": 394,
+  "topic": "MRI",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-11.jpg",
+  "options": [
+   "Fornix (body)",
+   "Corpus callosum (body)",
+   "Septum pellucidum",
+   "Anterior commissure"
+  ],
+  "answer": 0,
+  "explain": "On this midline sagittal T1 image the arrow marks the thin arched band of white matter just below the body of the corpus callosum. This is the body of the fornix, which carries fibres from the hippocampus to the mamillary bodies."
+ },
+ {
+  "id": 395,
+  "topic": "MRI",
+  "subtopic": "Posterior Fossa Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-12.jpg",
+  "options": [
+   "Left dentate nucleus",
+   "Left red nucleus",
+   "Left inferior olivary nucleus",
+   "Fastigial nucleus"
+  ],
+  "answer": 0,
+  "explain": "On this axial T1 image through the cerebellum the arrow marks the deep nucleus of the cerebellar white matter beside the fourth ventricle. This is the dentate nucleus, the largest of the deep cerebellar nuclei."
+ },
+ {
+  "id": 396,
+  "topic": "MRI",
+  "subtopic": "White Matter Tracts (DTI)",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-13.jpg",
+  "options": [
+   "Forceps minor (anterior forceps)",
+   "Forceps major",
+   "Cingulum",
+   "Uncinate fasciculus"
+  ],
+  "answer": 0,
+  "explain": "This diffusion tensor tractography image shows a U-shaped bundle of fibres at the front of the brain that crosses the midline through the genu of the corpus callosum. This is the forceps minor (anterior forceps), which connects the two frontal lobes."
+ },
+ {
+  "id": 397,
+  "topic": "MRI",
+  "subtopic": "Ventricular System",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-14.jpg",
+  "options": [
+   "Septum pellucidum",
+   "Fornix",
+   "Falx cerebri",
+   "Corpus callosum (genu)"
+  ],
+  "answer": 0,
+  "explain": "On this axial FLAIR image the arrow marks the thin midline partition between the frontal horns of the two lateral ventricles. This is the septum pellucidum."
+ },
+ {
+  "id": 398,
+  "topic": "MRI",
+  "subtopic": "Brain Anatomy",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-15.jpg",
+  "options": [
+   "Cingulate gyrus",
+   "Superior frontal gyrus",
+   "Paracentral lobule",
+   "Parahippocampal gyrus"
+  ],
+  "answer": 0,
+  "explain": "On this midline sagittal T1 image the arrow marks the gyrus that arches above the corpus callosum. This is the cingulate gyrus, part of the limbic system."
+ },
+ {
+  "id": 399,
+  "topic": "MRI",
+  "subtopic": "Cranial Nerves",
+  "q": "Which anatomy structure is the arrow pointing to?",
+  "image": "images/mri-anat-16.jpg",
+  "options": [
+   "Right trigeminal nerve",
+   "Right facial nerve",
+   "Right abducens nerve",
+   "Right vestibulocochlear nerve"
+  ],
+  "answer": 0,
+  "explain": "On this axial T1 image at the level of the pons the arrow marks the thick nerve root emerging from the side of the pons and heading toward Meckel cave. This is the right trigeminal nerve (CN V)."
  }
 ]
