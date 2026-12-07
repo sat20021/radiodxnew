@@ -56,7 +56,7 @@
                     <svg class="w-4 h-4 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
                     Arterial CTA Protocols
                 </h2>
-                <div class="space-y-2" id="pathway-buttons"></div>
+                <div class="space-y-2" id="pathway-buttons" class="max-h-[430px] overflow-y-auto pr-1"></div>
             </div>
 
             <!-- Injector Parameters -->
@@ -68,6 +68,26 @@
                     </h2>
 
                     <div class="space-y-3 text-xs">
+                        <div>
+                            <div class="text-slate-300 mb-1">IV Site (or tap on body)</div>
+                            <select id="inp-site" onchange="setIVSite(this.value)" class="w-full bg-slate-900 border border-slate-700/80 rounded-xl p-2 text-slate-200 text-xs shadow-inner">
+                                <option value="ac" selected>Antecubital (arm)</option>
+                                <option value="forearm">Forearm</option>
+                                <option value="hand">Hand (dorsal)</option>
+                                <option value="ej">External jugular (neck)</option>
+                                <option value="picc">PICC / Central line</option>
+                                <option value="foot">Foot (dorsal)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <div class="text-slate-300 mb-1">Trigger threshold (HU)</div>
+                            <select id="inp-hu" onchange="updateCalculator()" class="w-full bg-slate-900 border border-slate-700/80 rounded-xl p-2 text-slate-200 text-xs shadow-inner">
+                                <option value="100">100 HU</option>
+                                <option value="120">120 HU</option>
+                                <option value="150" selected>150 HU</option>
+                                <option value="180">180 HU</option>
+                            </select>
+                        </div>
                         <div>
                             <div class="flex justify-between text-slate-300 mb-1">
                                 <span>Contrast Volume (mL)</span>
@@ -107,6 +127,8 @@
                     </div>
                 </div>
 
+                <div id="site-warn" class="mt-3 text-[11px] leading-snug space-y-1"></div>
+
                 <!-- Live Metrics -->
                 <div class="mt-4 pt-3 border-t border-slate-800 grid grid-cols-2 gap-2 text-center text-xs">
                     <div class="bg-slate-900/80 p-2 rounded-xl border border-slate-800/80">
@@ -122,7 +144,7 @@
                         <div id="calc-mass" class="text-sm font-bold text-orange-400 font-mono">29.8 g I</div>
                     </div>
                     <div class="bg-slate-900/80 p-2 rounded-xl border border-slate-800/80">
-                        <div class="text-[10px] font-bold text-emerald-400">Aortic Arch Arrival</div>
+                        <div id="calc-peaklabel" class="text-[10px] font-bold text-emerald-400">Aortic Arch Arrival</div>
                         <div id="calc-peaktime" class="text-sm font-extrabold text-emerald-400 font-mono">14.8 s</div>
                     </div>
                 </div>
@@ -179,7 +201,14 @@
                     <g id="vascular-system">
                         <g id="venous-network">
                             <path id="v-cubital" class="vessel-vein" d="M 110 440 L 128 380 L 145 310" />
-                            <circle cx="110" cy="440" r="5" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5" />
+                            <g id="iv-markers" style="cursor:pointer" stroke="#ffffff" stroke-width="1.5">
+                                <circle id="mk-hand" onclick="setIVSite('hand')" cx="95" cy="490" r="6" fill="#38bdf8"><title>Hand IV</title></circle>
+                                <circle id="mk-forearm" onclick="setIVSite('forearm')" cx="110" cy="440" r="6" fill="#38bdf8"><title>Forearm IV</title></circle>
+                                <circle id="mk-ac" onclick="setIVSite('ac')" cx="128" cy="380" r="6" fill="#38bdf8"><title>Antecubital IV</title></circle>
+                                <circle id="mk-ej" onclick="setIVSite('ej')" cx="224" cy="150" r="6" fill="#38bdf8"><title>External jugular IV</title></circle>
+                                <circle id="mk-picc" onclick="setIVSite('picc')" cx="232" cy="230" r="6" fill="#38bdf8"><title>PICC / central line</title></circle>
+                                <circle id="mk-foot" onclick="setIVSite('foot')" cx="205" cy="858" r="6" fill="#38bdf8"><title>Foot IV</title></circle>
+                            </g>
                             <path class="vessel-vein" d="M 390 440 L 372 380 L 355 310" opacity="0.5" />
                             <path id="v-subclavian" class="vessel-vein" d="M 145 310 Q 180 250, 232 230" />
                             <path id="v-svc" class="vessel-vein" d="M 235 230 L 235 265" stroke-width="6" />
@@ -265,13 +294,13 @@
 
             <div class="glass-card rounded-2xl p-3.5 text-[11px] text-slate-400 leading-normal border border-slate-800">
                 <span class="font-bold text-emerald-400 block mb-1">Accurate Practical Rule:</span>
-                Arm-to-Aorta transit time is ~14–16s at 4.5 mL/s. Higher flow rate shifts bolus arrival earlier by ~1.5–2.5 seconds.
+                Average adult, antecubital IV at 4.5 mL/s: arm-to-aorta ~15 s. Hand +3 s, foot +14 s, neck/central line earlier by 3-4 s. Each +1 mL/s of flow shifts arrival ~1 s earlier. Estimates only: confirm with test bolus / bolus tracking.
             </div>
         </div>
 
     </main>
 
     <!-- JS Logic -->
-<script src="js/contrast.js"></script>
+<script src="contrast.js"></script>
 </body>
 </html>
