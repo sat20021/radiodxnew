@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MRI Protocol Setup Master Manual | RadioDx Academy</title>
+<meta name="description" content="Searchable MRI protocol manual from RadioDx Academy: sequences, slice thickness and gap for brain, spine, head and neck, body and joint MRI.">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--ink:#14202e;--line:#d9e0e7;--navy:#0b1f36;--teal:#0d8f87}
+[data-theme=dark]{--bg:#09131f;--card:#112033;--ink:#e6edf4;--line:#263a52;--teal:#35c2b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Public Sans",system-ui,sans-serif}
+h1,h2{font-family:Newsreader,Georgia,serif}a{color:var(--teal)}
+header{background:var(--navy);color:#fff;padding:32px 16px;text-align:center}header a{color:#7fe0d8}
+header svg{width:150px;fill:none;stroke:#35c2b8;stroke-width:3}
+main{max-width:1200px;margin:auto;padding:16px;scroll-margin-top:140px}
+.bar{position:sticky;top:0;background:var(--bg);padding:8px 16px;border-bottom:1px solid var(--line);z-index:2;text-align:center}
+input{width:100%;max-width:600px;padding:10px;font:inherit;border:1px solid var(--teal);border-radius:8px;background:var(--card);color:var(--ink)}
+button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:5px 10px;margin:3px;cursor:pointer}
+button[aria-pressed=true]{background:var(--teal);color:#fff}
+.stats{display:flex;flex-wrap:wrap;gap:8px}.stats div,details,.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stats div{flex:1 1 130px}.stats b{display:block;font-size:24px;color:var(--teal)}
+details{margin:10px 0;scroll-margin-top:140px}summary{cursor:pointer;font-weight:600}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;min-width:720px}th,td{border:1px solid var(--line);padding:6px;text-align:left}
+.na{opacity:.55}mark{background:#ffd95a;color:#000}
+#top{position:fixed;right:12px;bottom:12px}
+@media print{.bar,button,#top{display:none}body{background:#fff;color:#000}}
+th{background:var(--navy);color:#fff}td{vertical-align:top}.joint td:nth-child(-n+5){white-space:nowrap}.joint td:nth-child(n+6){min-width:180px}
+header{background:linear-gradient(135deg,#0b1f36,#0f4a5c)}header h1{font-size:clamp(26px,5vw,42px);margin:8px 0}
+.stats div{border-top:4px solid var(--teal);text-align:center}
+#lib h2{margin:28px 0 8px;padding-bottom:6px;border-bottom:3px solid var(--teal)}
+details{padding:0;overflow:hidden;border-left:5px solid var(--teal);box-shadow:0 2px 8px #0000000f}
+summary{padding:14px 16px;font-size:16px}details[open] summary{border-bottom:1px solid var(--line)}
+details .scroll,details ul{margin:12px}ul{padding:10px 10px 10px 28px;background:var(--bg);border-radius:8px}
+tr:nth-child(even) td{background:color-mix(in srgb,var(--teal) 7%,transparent)}td:first-child{font-weight:600}
+.tag{float:right;font-size:11px;padding:2px 10px;border-radius:20px;color:#fff;background:#0b6f69}
+details.tumor{border-left-color:#c2410c}.tumor .tag{background:#c2410c}
+button{border-radius:20px}button:hover{border-color:var(--teal)}
+@media print{details{box-shadow:none;overflow:visible}}
+</style></head><body>
+<header>
+<a href="index.html">← RadioDx Home</a> · <a href="ct-protocol-master-manual.html">CT Protocol Manual</a><br>
+<svg viewBox="0 0 160 110" aria-hidden="true"><rect x="25" y="5" width="90" height="95" rx="30"/><circle cx="70" cy="52" r="28"/><path d="M45 68H155M110 68v32"/></svg>
+<h1>MRI Protocol Setup Master Manual</h1><p>RadioDx MRI Academy | Learn. Understand. Perform.</p>
+</header>
+<div class="bar">
+<input id="q" type="search" aria-label="Search protocols" placeholder="Search protocol, region, sequence, thickness, keyword">
+<button id="theme">Dark / Light</button>
+<div id="cats"></div></div>
+<main id="main">
+<div class="stats" id="stats"></div>
+<p class="box"><b>Note:</b> One general slice thickness and gap is shown for each sequence. Values can differ between scanners. For study only: actual scanning must follow your current approved departmental protocols and radiologist instructions.<br>
+<b>Educational addition:</b> “Why run it?” and “What to look for” are general teaching points, not part of the departmental protocol.<br>
+<b>General instructions:</b> Call faculty for any confusion about protocolling, especially for uncommon scans or indications. If the patient is uncooperative for more than two sequences, remove the patient and reschedule under anaesthesia/sedation.<br>
+<b>⚠ Safety (educational addition):</b> Screen every person before Zone IV. Never scan an implant or device until its MR conditions are verified and departmental safety procedures are followed.</p>
+<p id="none" hidden>No matching protocol.</p>
+<div id="lib"></div>
+</main>
+<button id="top">↑ Top</button>
+<script>
+const V={a:"5.0mm/1.0mm",b:"5mm/1.5mm",c:"3.0mm/1.0mm",d:"3-4mm/0.5mm",e:"3.0mm/0.5mm",f:"3.0/0.3",g:"3.0/0.0",h:"3.0/0.0mm",j:"3.0/0.5",k:"3.0mm/0.0mm",m:"4.0mm/1.0mm",n:"4.0mm/1.5mm",o:"6.0mm/1.0mm",p:"7.0mm/1.5mm",r:"4.0mm/0.0mm",s:"5.0mm/1.5mm",t:"3.0 mm",u:"3-5mm",w:"3.0mm/1.0 mm",x:"4.0mm/-1.0",z:"4.0mm/2.0mm"};
+V.g="3.0/0.0";
+const P=[];
+// category, name, pages, rows "sequence|thickness/gap", notes
+const add=(c,n,pg,rows,notes=[])=>P.push({c,n,pg,notes,rows:rows.trim().split("\n").map(l=>{const [name,v=""]=l.split("|");const [th="",gap=""]=(V[v]||v).split("/");return [name,th,gap]})});
+const brain=`Axial T2|a
+Axial T1 FLAIR|a
+Axial GRE/SWI|a
+Coronal T2|a
+Ax DWI|a`;
+const pc=`Post contrast Axial T1|a
+Post contrast Ax FLAIR|a`;
+add("Brain","MRI Brain","1",`Sag T1|a
+${brain}
+Optional: Hi res 3 mm T2W cuts in either ax or cor plane for small lesions
+${pc}
+3D FSPGR Ax, reconstruct coronal and sagittal and send to PACS`,["Pediatric brain: T2 and “?others” sequences in 3 mm ST and “o or 0.5 mm” gap (unclear in source: needs verification).","Methotrexate toxicity (ALL etc): just do DWI and T2; if positive stop there, if negative do full scan.","Rule out PRESS: don’t give contrast if positive on non-contrast."]);
+add("Brain","Brain Tumor Protocol","1–2",`${brain}
+Optional: Hi res 3 mm T2W cuts along axial or cor plane for small lesions/tumors
+GRE perfusion / EPI perfusion|5.0mm/1.0mm
+${pc}
+Post contrast 3D FSPGR Sag, reconstruct coronal and send to PACS
+Optional: Spectroscopy in BTRADS 3 only; NOT for BTRADS 1, 2 or 4
+Screening spine (if ordered): T2W Sag (3 stack)|c
+Screening spine (if ordered): T1W PC FS (3 stack)|c
+Additional: Sag DWI for medulloblastoma patients only`,["Tumor protocol plus neuronavigation: replace Cor T2 with Cor 3D T2 and take the post contrast 3D FSPGR Ax, covering nose and ears in both for anatomic landmarks.","Meningioma: take post contrast sequences in all three planes for baseline scan / residual tumor on follow-up."]);
+add("Brain","MRI Mets Screening","2",`Sag T1|a
+Axial T2|a
+Ax DWI|a
+${pc}
+Post contrast 3D FSPGR Ax, reconstruct coronal and sagittal and send to PACS`,["Do not take FSPGR if multiple (>5) mets are seen on the PC Ax T1 and FLAIR.","Do perfusion and SWI/GRE if the patient has had radiation therapy for brain mets (post treatment change vs radiation necrosis).","Do full tumor protocol if lesion is indeterminate for mets vs primary brain neoplasm."]);
+add("Neuro","MRI DTI","3",`32 directions acquisition at b1000, axial plane`,["Colour FA maps need NOT be pushed to PACS."]);
+add("Neuro","MRI Neuronavigation (isolated)","3",`Ax FSPGR including nose and ears (anatomic landmark)|1.0mm/0
+Cor 3D T2|1.0mm/0`,["No contrast unless specified in the requisition."]);
+add("Angiography & Venography","MRI Angiography","3",`3D TOF of Circle of Willis|0.7mm/0.0mm`,["Neck angio only occasionally, in a patient with an infarct, to look for carotid plaque, in discussion with consultant.","Technicians need to reconstruct properly after cutting out non-vascular structures.","Contrast-enhanced angio is rarely required; only after discussion with consultant."]);
+add("Angiography & Venography","MRI Venography","3",`2D TOF|2.0mm
+Ax 3D PC FSPGR|2.0mm`);
+add("Neuro","MRI Acute Stroke","3–4",`Ax DWI|a
+Ax FLAIR|a
+If patient can be thrombolysed: Perfusion MRI +/- 3D TOF COW Angio and stop
+Not for thrombolysis: Sag T1|a
+Not for thrombolysis: Axial T2|a
+Not for thrombolysis: Axial T1 FLAIR|a
+Not for thrombolysis: Axial GRE/SWI|a
+Not for thrombolysis: Coronal T2|a
+Not for thrombolysis: 3D TOF COW Angio
+Not for thrombolysis: Dynamic neck angiography for CCA bifurcation (cor plane)`,["Contact IR before or while starting the scan about feasibility of thrombolysis. If possible, tailor the scan only to decide on thrombolysis.","Can take additional Cor DWI if there are any doubts.","Discuss with consultant the need for neck angio."]);
+add("Neuro","Brain Death","4",`Axial T2
+Axial gradient
+Axial DWI
+TOF MRA of Circle of Willis`);
+add("Neuro","Pituitary Protocol","4–5",`Axial T2 FLAIR|5.0/1.0
+SFOV Cor T1|f
+SFOV Sag T1|f
+SFOV Cor T2|f
+Optional: SFOV Axial T2 if small lesion better seen on axial|f
+Optional: SFOV Sag T2 if macroadenoma pushing the chiasm|f
+DWI|5.0/1.0
+DYNAMIC (suspected microadenomas only)|2.0/0.2
+Cor T1|3.0/1.0
+Sag T1|3.0/1.0
+3D FSPGR whole brain`);
+add("Spine","Degenerative Spine (3-level or 2-level)","5",`Sagittal T2 screening (3-level)|c
+Dedicated Sagittal T1 at site of interest|c
+Dedicated Sag T2 at site of interest (if relevant)|c
+Ax T2 at disc level (LS: multiple stacks L1-2 to L5-S1; cervical similar)|d
+Ax T1 at disc level (similar planning)|d
+Coronal STIR at site of abnormality; include SI joints if LS spine|c`);
+add("Spine","Spine for Primary Intra-axial Tumor","5",`Sagittal T2 (3-level)|c
+Sagittal T1 (3-level)|c
+Ax T2 at site of interest|d
+Ax T1 at site of interest|d
+Post contrast Sagittal T1 (3-level)|c
+Post contrast axial T1 at site of interest|d`);
+add("Spine","Vertebral or Leptomeningeal Mets (3-level or 2-level)","5–6",`Sagittal T2 (2-level)|c
+Sagittal T1 (3-level)|c
+Sag STIR (2-level)
+Dedicated Sag T2 at site of interest (if relevant)|c
+Ax T2 at site of interest|d
+Ax T1 at site of interest|d
+Cor DWI (DWIBS) of spine (b=800), myeloma patients only
+Post contrast Sagittal T1 (3-level)|c
+Post contrast axial T1 at site of interest|d`,["3-level spine helps detect subtle lesions. 2-level spine is mainly for vertebral level counting and gross screening.","Send the fused (stitched) images for every patient.","Dedicated axials: for a small abnormality take 3 mm instead of 4 mm.","Dedicated Sag T2 if a 2-stack does not show it well, especially dorsal lesions at FOV edges."]);
+add("Head & Neck","MRI Orbit (Retinoblastoma)","6",`Axial T2 FLAIR Brain|5.0/1.0
+Coronal T2 orbit (non FS)|g
+Axial T1 orbit (non FS)|g
+Ax FIESTA
+Axial T2 orbit (non FS)|g
+Post contrast Coronal T1 FS orbit|g
+Post contrast Axial T1 FS orbit|g
+Post contrast sagittal T1 FS both orbits|g
+Post contrast FSPGR brain`,["Cover the pineal region on at least one sagittal image.","T1 and T2 pre-contrast sequences must NOT be fat saturated."]);
+const hn=`Coronal T1|c
+Sagittal T2|m
+Axial T1|c
+Axial T2|c`;
+const hn2=`DWI|m
+Axial T1 PC FS|c
+Coronal T1 PC FS|c
+3D FSPGR Sagittal T1 PC FS`;
+add("Head & Neck","MRI Tongue / Buccal","6–7",`Coronal STIR|m
+${hn}
+${hn2}`);
+add("Head & Neck","Skull Base / PNS / Temporal Bone / Parotid / Nasopharynx","7",`Coronal STIR (large FOV)|m
+Coronal T1 non FS (small FOV, primary)|c
+Sagittal T1 (large FOV)|m
+Axial T1 (small FOV, primary)|c
+Axial T2 (small FOV, primary)|c
+Axial T2 (large FOV, entire neck)|a
+DWI|m
+Axial T1 PC FS (small FOV, primary)|c
+Coronal T1 PC FS (small FOV, primary)|c
+3D FSPGR Axial T1 PC FS (large FOV, to cover neck nodes)`);
+add("Head & Neck","MRI Neck","7",`Coronal STIR|m
+${hn}
+Axial STIR (SFOV)|c
+${hn2}`);
+add("Breast","MRI Breast","8",`Axial T1|e
+Axial T2|e
+Axial STIR|e
+Axial DWI|e
+Axial Dynamic (Dynacad)|2.5mm/1.5mm
+Sagittal PC T1|3.0mm/1.5`,["Sagittal PC T1 gap has no unit in the source: needs verification."]);
+add("Musculoskeletal","BST Tumor Protocol","8–9",`Coronal T1 (large FOV, proximal and distal joints)|t
+Coronal STIR (large FOV, proximal and distal joints)|t
+Axial T1 non FS (SFOV, perpendicular to bone)|t
+Axial T2 (SFOV, perpendicular to bone)|t
+Sagittal T2 (SFOV, long axis of bone)|t
+Axial GRE/FFE (SFOV, perpendicular to bone)|5.0 mm
+Axial DWI (perpendicular to bone)|5.0 mm
+Dynamic PC imaging|t
+Axial T1 PC FS (perpendicular to bone)|t
+Coronal T1 PC FS (long axis of bone)|t
+Sagittal T1 PC FS (long axis of bone)|t
+Screening large FOV post contrast Cor, only if lesion seen on pre contrast|t`,["Large (multipurpose) coil only for the first two screening sequences; dedicated flex coil (15–20 cm coverage) for focused tumour imaging. Keep matrix high.","Axials perpendicular to bone; coronal and sagittal along the coronal axis of bone, not oblique to it.","Skip lesion on screening T1/STIR: cover it on a full length post contrast scan.","Sacral lesion: oblique axials and coronals along the plane of sacrum.","Cover axials 5 cm beyond the longest extent of periosteal or marrow disease (whichever worse).","Keep Vit E tablet at palpable lesions / site of pain."]);
+add("Special","Vascular Malformation / Hemangioma","9",`Cor STIR|u
+Ax T2 (3 mm smaller lesions; 5 mm larger)|u
+Ax T1 non FS|u
+Ax FFE|u
+Pre contrast T1FS
+Post contrast T1FS at 30s, 70s, 2 min and 5 min
+DWI between the 2 min and 5 min scans|u`,["3 mm cuts for smaller lesions, 5 mm for larger.","AVMs: take dynamic post contrast images; talk to consultant before the scan."]);
+add("Body","MRI Abdomen / Liver","9–10",`Coronal T2|o
+Axial T2|o
+Axial T1 in and out of phase|o
+Axial FIESTA/BTFE|o
+Axial DWI|o
+Small FOV focused T2|3.0mm/4.0mm
+Axial Dynamic PC|r
+Post contrast Coronal T1|o
+Post contrast Axial T1 (THRIVE/Dixon, not T1 TFE)|o`,["Hepatobiliary phase for indeterminate lesions (benign vs malignant) or when FNH is a differential; call consultant when in doubt.","Dedicated pancreatic protocol: similar sequences, optimised for pancreas, with a small FOV pancreatic T2W."]);
+add("Body","MRCP","10",`Coronal T2 (SSFSE)|o
+Axial T2 (SSFSE)|o
+3D Thin slab MRCP|1.8mm/0.0mm
+Radial 2D Thick slab|4.0mm/5-9mm
+Ax T1 in and out of phase / Dixon|o
+Axial thin T2|3.0mm/4.0mm
+Axial thin T2FS|3.0mm/4.0mm
+Cor thin T2FS|3.0mm/4.0mm
+Axial DWI|o`,["Contrast optional based on indication and findings."]);
+add("Body","MRI Pelvis (Rectum)","10",`Sag T2 (SFOV)|e
+Axial T1 (LFOV)|a
+Axial T2 (LFOV)|a
+Axial obl T2 (SFOV)|w
+Coronal obl T2 (SFOV)|c
+DWI (LFOV)|a`,["Take axial T1 oblique (small FOV) if a lot of mucin is present.","Source mentions a detailed matrix protocol “attached ahead”; it is not in the supplied 15 pages."]);
+const obl=`Axial obl T2 (SFOV)|w
+Coronal obl T2 (SFOV)|c`;
+add("Body","MRI Cervix","10–11",`Sag T2 (SFOV)|e
+Axial T1 (LFOV)|a
+Axial T2 FS/SPIR (LFOV)|a
+${obl}
+DWI (LFOV)|a
+If contrast: Dynamic PC Sag|r
+If contrast: Post contrast Axial T1 (printed “SFPV”)|c
+If contrast: Post contrast T1 axial (LFOV)|a
+Screening abdomen: Cor T2 Abdomen|a
+Screening abdomen: Ax T2FS/SPIR Abdomen|a
+Screening abdomen: Ax PC T1FS if contrast (Dixon/THRIVE, NOT T1 TFE)|a`,["IV contrast only in select cases: small barely visible lesion, lesion limited to cervix or fornix, or equivocal post-treatment lesion.","No IV contrast at baseline if parametrial or adjacent viscera/ureter involvement is present.","No IV contrast post treatment if there is no recurrence or clear recurrence."]);
+add("Body","MRI Endometrium (Uterus)","11–12",`Sag T2 (SFOV)|e
+Sag DWI (like Sag T2, immediately after it)|e
+Axial T1 (LFOV)|a
+Axial T2 FS/SPIR (LFOV)|a
+Ax DWI (LFOV)|a
+${obl}
+Dynamic PC Sag|r
+Post contrast Coronal T1 (SFOV)|c
+Post contrast Axial T1 (printed “SFOC”)|c
+Post contrast T1 axial (LFOV)|a
+Screening abdomen: Cor T2 Abdomen
+Screening abdomen: Ax T2 FS/SPIR Abdomen|a
+Screening abdomen: Ax PC T1FS (Dixon/THRIVE, NOT T1 TFE)|a`);
+add("Body","MRI Ovary","12",`Cor T2 (LFOV)|a
+Axial obl T1 non FS (SFOV) / DIXON (SFOV)|w
+Axial obl T2 non FS (SFOV)|w
+Coronal obl T2 non FS (SFOV)|c
+DWI (LFOV) (b=800-1000)|a
+Axial Dynamic PC (pre contrast mask gives FS images; solid component and outer myometrium in same plane)|r
+Post contrast Cor T1 FS (SFOV)|c`,["Draw dynamic CE curves with one ROI on the solid enhancing component of the ovarian lesion and the other on the outer myometrium."]);
+add("Body","MRI Kidney","12",`Coronal T2|a
+Axial T1 SPGR / T1 IP/OP|m
+Axial 2D FIESTA/BTFE|m
+Axial 3D Dual / Dual FFE|m
+Axial DWI|a
+Urography Thin|1.8mm/0.0mm
+Dynamic PC COR|r
+Post contrast Axial T1|m`);
+add("Body","MRI Prostate","13",`Ax T1 Large FOV|5.0/0.5
+Sag T2 SFOV|f
+Cor T2 SFOV|f
+Axial T2 SFOV|f
+DWI LFOV (b=1000/1200)|5.0/1.5
+DWI SFOV (b=1500)|f
+Dynamic Ax|4.0/-2.0
+Cor T1 pc|f`,["Patient should not void for at least half an hour before the scan (partly distended bladder to look for ureters). If bladder is collapsed throughout, take a delayed small FOV axial T2 to delineate ureters (ask consultant if in doubt).","Take Vista fusion biopsy only if fusion biopsy is planned.","Bone lesion on pre contrast large FOV not covered by post contrast small FOV: take a 5 mm axial PC large FOV."]);
+// Joint tables: "sequence|FOV|matrix|unlabelled number|slice"
+const joint=(n,pg,rows,notes=[])=>P.push({c:"Musculoskeletal",n:"BST Non-Tumor (Benign Joint): "+n,pg,joint:1,notes,rows:rows.split("\n").map(l=>l.split("|").filter((_,i)=>i!=3))});
+const grid=(seqs,f)=>seqs.map(s=>[s,...f(s)].join("|")).join("\n");
+const ps=["PD Axial","PD Sagittal","PD Coronal","STIR Axial","STIR Sagittal","STIR Coronal"];
+joint("Foot","13",grid(["PD Axial (long axis)","T2 Fat sat Axial (long axis)","PD Coronal (short axis)","T2 Fat sat Coronal (short axis)","PD Sagittal","T2 Fat sat Sagittal"],s=>["10-12 cm",s=="T2 Fat sat Sagittal"?"":"256 x 256",s.startsWith("T2")?"2":"1",s=="PD Axial (long axis)"?"3mm, 0.5 mm gap":""]));
+joint("Hand","14",grid(["PD Axial","T2 Fat sat Axial","PD Coronal","T2 Fat sat Coronal","PD Sagittal","T2 Fat sat Sagittal"],s=>["6 cm",s.startsWith("PD")?"512 x 224":"256 x 192","1","3 mm"]));
+joint("Ankle","14",grid(["PD Axial","PD Sagittal","PD Coronal","STIR Axial","STIR Sagittal","STIR Coronal"],s=>[s.endsWith("Axial")?"10 cm":"12 cm","256 x 256",s.endsWith("Axial")?"2":"1","3 mm"]));
+joint("Hip","14",`STIR Coronal|Large, both hips|320 x 320|2|3mm
+T1 Coronal|Large, both hips|320 x 320|1|3mm
+PD Oblique Axial|Small, one hip|512 x 512|1|3mm
+PD Sagittal|Small, one hip|320 x 320|1|3mm
+PD Coronal|Small, one hip|320 x 320|1|3mm`);
+joint("Knee","14–15",grid(ps,s=>["14 cm",s.startsWith("PD")?"512 x 256":"256 x 192","2","3 mm"]));
+joint("Shoulder","15",grid(ps,s=>["14 cm","256 x 256","1","3 mm"]));
+joint("Elbow","15",grid(ps,s=>["8-12 cm","256 x 256",s.startsWith("PD")?"1":"2","3 mm"]));
+joint("Wrist","15",grid(ps,s=>["8 cm","512 x 224","1","3 mm"]));
+
+// Educational: [pattern, why it is run, what to look for]
+const W=[
+[/3D PC/i,"Phase contrast venography: signal comes from moving blood","Venous sinus patency, filling defect or flow gap"],
+[/spectroscopy/i,"Measures tissue metabolites","Choline, NAA, creatine and lactate pattern of a lesion"],
+[/perfusion/i,"Assesses blood supply of tissue","Raised blood volume in tumour; in stroke, mismatch with DWI"],
+[/32 direction/i,"DTI maps direction of water diffusion","White matter tracts and their relation to a lesion"],
+[/DWI|diffusion/i,"Shows restricted water movement; read with ADC","Acute infarct, abscess, cellular tumour (bright DWI, dark ADC)"],
+[/neck angio/i,"Looks at neck vessels","Carotid bifurcation plaque and narrowing"],
+[/TOF/i,"Flow-based angiography or venography without routine contrast","Stenosis, occlusion, aneurysm, vascular malformation"],
+[/MRCP|thick slab|thin T2/i,"Heavily T2 weighted view of static fluid","Bile and pancreatic ducts: stone, stricture, dilatation"],
+[/urograph/i,"Shows the urine-filled collecting system","Obstruction, filling defect, ureter course"],
+[/dynamic|30s, 70s/i,"Repeated imaging as contrast arrives and washes out","Timing and pattern of enhancement; time-intensity curves"],
+[/post contrast|PC FS|\bPC\b/i,"Gadolinium shows vascularity and barrier breakdown","Enhancing tumour, infection, inflammation, leptomeningeal or nodal disease"],
+[/in and out|IP\/OP|dual|dixon/i,"Compares fat and water in phase and out of phase","Microscopic fat (signal drop): fatty liver, adrenal adenoma"],
+[/T1 FLAIR/i,"T1 with CSF suppressed; better grey-white contrast","Anatomy, white matter lesions, baseline before contrast"],
+[/FLAIR/i,"T2 weighting with CSF signal suppressed","Oedema, periventricular and cortical lesions, subarachnoid abnormality"],
+[/STIR/i,"Fat suppressed, fluid sensitive","Marrow oedema, infection, metastasis, soft tissue oedema"],
+[/GRE|SWI|FFE|gradient/i,"Sensitive to blood products, iron and calcium","Haemorrhage, microbleeds, calcification (dark)"],
+[/FIESTA|BTFE/i,"Bright fluid with fine detail","Cranial nerves, small structures against fluid, bowel and vessels"],
+[/FSPGR/i,"Thin T1 volume for multiplanar reconstruction","Lesion extent in all planes; navigation planning"],
+[/T2.*(FS|fat sat|SPIR)/i,"Fat suppressed T2 makes fluid stand out","Oedema, inflammation, tears, nodes"],
+[/T1.*FS|T1FS/i,"Fat suppressed T1","Baseline for enhancement; separates fat from blood or protein"],
+[/\bPD\b/i,"Proton density gives high detail in joints","Meniscus, ligament, tendon, labrum and cartilage injury"],
+[/T2/i,"Fluid appears bright: main pathology sequence","Oedema, tumour, cysts, anatomy against fluid"],
+[/T1/i,"Anatomy sequence; fat is bright","Normal anatomy, marrow replacement, fat, subacute blood"]];
+const why=name=>{const x=W.find(w=>w[0].test(name));return x?[x[1],x[2]]:["",""]};
+// Joint-wise points: [PD/T1 anatomy, fluid-sensitive findings]
+const J={Foot:["Ligaments, tendons, plantar fascia, joint cartilage","Stress fracture, marrow oedema, plantar fasciitis"],
+Hand:["Flexor and extensor tendons, pulleys, collateral ligaments","Tenosynovitis, synovitis, occult fracture"],
+Ankle:["Lateral and deltoid ligaments, Achilles and other tendons, talar dome cartilage","Bone bruise, stress fracture, tendinopathy, effusion"],
+Hip:["Labrum, cartilage, gluteal tendons, marrow","Avascular necrosis oedema, stress fracture, bursitis, effusion"],
+Knee:["Meniscus, cruciate and collateral ligaments, cartilage","Bone bruise, effusion, Baker cyst, ligament sprain"],
+Shoulder:["Rotator cuff, labrum, biceps tendon","Cuff tear, bursitis, bone bruise"],
+Elbow:["Collateral ligaments, flexor and extensor origins, biceps and triceps","Epicondylitis, effusion, bone bruise"],
+Wrist:["TFCC, scapholunate and other ligaments, tendons","Occult scaphoid fracture, ganglion, tenosynovitis"]};
+const info=(name,p)=>{if(!p.joint)return why(name);const j=J[p.n.split(": ")[1]];
+ if(/^STIR|fat sat/i.test(name))return ["Fat suppressed: makes fluid and oedema stand out",j[1]];
+ if(/^T1/.test(name))return ["Anatomy and marrow fat",("Marrow replacement, fracture line, anatomy")];
+ return ["High detail of joint structures",j[0]]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const plane=s=>[[/\bsag/i,"Sagittal"],[/\bcor(onal)?\b/i,"Coronal"],[/\bax(ial)?\b/i,"Axial"],[/\b3D\b/,"3D"]].filter(x=>x[0].test(s)).map(x=>x[1]).join(", ")||"Not specified";
+let cat="All";
+const cats=["All",...new Set(P.map(p=>p.c))];
+function render(){
+ const q=$("q").value.trim().toLowerCase();
+ const hl=s=>{if(!q)return esc(s);const i=s.toLowerCase().indexOf(q);return i<0?esc(s):esc(s.slice(0,i))+"<mark>"+esc(s.slice(i,i+q.length))+"</mark>"+esc(s.slice(i+q.length))};
+ const cell=v=>v?hl(v):'<span class="na">Not specified</span>';
+ let out="",n=0,last="";
+ cats.slice(1).flatMap(c=>P.map((p,i)=>[p,i]).filter(x=>x[0].c==c)).forEach(([p,i])=>{
+  if(cat!="All"&&p.c!=cat)return;
+  if(q&&![p.c,p.n,...p.notes,...p.rows.flat(),...p.rows.flatMap(r=>info(r[0],p))].join(" ").toLowerCase().includes(q))return;
+  n++;
+  if(p.c!=last){out+=`<h2>${esc(p.c)}</h2>`;last=p.c}
+  const tag=p.joint?"Non-Tumor":/Tumor/.test(p.n)?"Tumor":"";
+  const head=p.joint?["Sequence","Plane","FOV","Matrix","Slice / gap"]:["Sequence","Plane","Slice thickness","Slice gap"];
+  head.push("Why run it?","What to look for");
+  out+=`<details class="${tag=="Tumor"?"tumor":""}" id="p${i}"${q?" open":""}><summary>${hl(p.n)}${tag?`<span class="tag">${tag}</span>`:""}</summary><div class="scroll"><table class="${p.joint?"joint":""}"><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr>${p.rows.map(r=>`<tr><td>${hl(r[0])}</td><td>${plane(r[0])}</td>${r.slice(1).map(v=>`<td>${cell(v)}</td>`).join("")}${info(r[0],p).map(v=>`<td>${v?hl(v):"—"}</td>`).join("")}</tr>`).join("")}</table></div>${p.notes.length?`<ul>${p.notes.map(t=>`<li>${hl(t)}</li>`).join("")}</ul>`:""}</details>`;
+ });
+ $("lib").innerHTML=out;$("none").hidden=n>0;
+}
+$("cats").innerHTML=cats.map(c=>`<button data-cat="${esc(c)}" aria-pressed="${c=="All"}">${esc(c)}</button>`).join("");
+$("stats").innerHTML=[["Protocols",P.length],["Categories",cats.length-1],["Sequence / step rows",P.reduce((a,p)=>a+p.rows.length,0)],["Special notes",P.reduce((a,p)=>a+p.notes.length,0)]].map(x=>`<div><b>${x[1]}</b>${x[0]}</div>`).join("");
+$("q").oninput=render;
+$("theme").onclick=()=>{const r=document.documentElement,t=r.dataset.theme=="dark"?"light":"dark";r.dataset.theme=t;try{localStorage.setItem("rdx-theme",t)}catch(e){}};
+try{document.documentElement.dataset.theme=localStorage.getItem("rdx-theme")||"light"}catch(e){}
+$("top").onclick=()=>scrollTo(0,0);
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ const d=b.dataset;
+ if(d.cat){cat=d.cat;document.querySelectorAll("[data-cat]").forEach(x=>x.setAttribute("aria-pressed",x==b));render()}
+});
+render();
+</script></body></html>
